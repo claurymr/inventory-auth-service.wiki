@@ -12,8 +12,8 @@
 - **Request:** 
     ```json
     {
-        "UserName": "string",
-        "Password": "number",
+        "username": "string",
+        "password": "number",
     },
     ```
 - **Response: 200 Ok**
